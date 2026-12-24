@@ -20,7 +20,7 @@
   },
   "homepage": "https://github.com/stsanchez/invoice_online#readme",
   "dependencies": {
-    "axios": "^1.13.5",
+    "axios": "^1.22.0",
     "cors": "^2.8.6",
     "dotenv": "^17.2.4",
     "express": "^5.2.1",
